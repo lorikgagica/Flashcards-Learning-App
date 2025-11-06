@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What is the capital of Italy?",
+        "answer": "Rome",
+        "category": "Geography",
+        "learned": false
+    },
+    {
+        "question": "What is the chemical symbol for water?",
+        "answer": "H2O",
+        "category": "Science",
+        "learned": false
+    },
+    {
+        "question": "Who wrote 'To Kill a Mockingbird'?",
+        "answer": "Harper Lee",
+        "category": "Literature",
+        "learned": false
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "answer": "Mars",
+        "category": "Astronomy",
+        "learned": false
+    },
+    {
+        "question": "What is the largest ocean on Earth?",
+        "answer": "Pacific Ocean",
+        "category": "Geography",
+        "learned": false
+    },
+    {
+        "question": "What is the square root of 64?",
+        "answer": "8",
+        "category": "Mathematics",
+        "learned": false
+    },
+    {
+        "question": "In which year did World War II end?",
+        "answer": "1945",
+        "category": "History",
+        "learned": false
+    },
+    {
+        "question": "What gas do plants absorb from the atmosphere?",
+        "answer": "Carbon Dioxide",
+        "category": "Biology",
+        "learned": false
+    },
+    {
+        "question": "Who painted the Mona Lisa?",
+        "answer": "Leonardo da Vinci",
+        "category": "Art",
+        "learned": false
+    },
+    {
+        "question": "What is the smallest prime number?",
+        "answer": "2",
+        "category": "Mathematics",
+        "learned": false
+    }
+]
